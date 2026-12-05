@@ -959,11 +959,11 @@ function initWorkArchive() {
             item.sourceType === "youtube"
               ? `<img src="https://i.ytimg.com/vi/${item.videoId}/hqdefault.jpg" alt="${item.title}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
                  <div class="archive-slate" style="display:none;">
-                   <div class="archive-slate-top"><span>#${num}</span><span>${item.format}</span></div>
+                   <div class="archive-slate-top">Production #${num}</div>
                    <div class="archive-slate-title">${item.title}</div>
                  </div>`
               : `<div class="archive-slate">
-                   <div class="archive-slate-top"><span>#${num} • ${item.client}</span><span>Drive Reel</span></div>
+                   <div class="archive-slate-top">Archive #${num} • ${item.client}</div>
                    <div class="archive-slate-title">${item.title}</div>
                  </div>`;
 
