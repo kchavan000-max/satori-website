@@ -3,19 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Satori Advertising &amp; Entertainment — Cinema, Brand Films &amp; AI Hybrid Studio</title>
+  <title>SATORI ADVERTISING &amp; ENTERTAINMENT — Stories Without Boundaries</title>
 
-  <!-- SEO & OpenGraph Metadata -->
-  <meta name="description" content="Satori Advertising &amp; Entertainment is an Indian film production and creative studio founded by Karan S. Chavan. Feature films (Imago, Bardovi, Chikeezing), AI cinema (The Last Wanderer, Maun), AI + Live-Action Hybrid Production, and brand campaigns." />
-  <meta name="keywords" content="Satori Advertising & Entertainment, Karan S Chavan, Sid Vinchurkar, Imago Netflix, Bardovi, Chikeezing, The Last Wanderer, AI Hybrid Production, Brand Films India" />
+  <meta name="description" content="Satori Advertising & Entertainment is an independent creative production studio in India working across feature films (Imago, Bardovi, Bol Bol Rani, Chikeezing), AI cinema (The Last Wanderer, Maun), live-action & AI commercials, and hybrid filmmaking." />
+  <meta name="keywords" content="Satori Advertising & Entertainment, Karan S Chavan, Sid Vinchurkar, Imago Netflix, Bardovi, Bol Bol Rani, Chikeezing, The Last Wanderer, AI Hybrid Filmmaking, Brand Films India" />
   <meta name="author" content="Karan S. Chavan" />
-  <meta property="og:title" content="Satori Advertising &amp; Entertainment — Cinema, Brand Films &amp; AI Hybrid Studio" />
-  <meta property="og:description" content="Feature films, award-winning AI cinema, AI + Live-Action hybrid production, and corporate brand films." />
+  <meta property="og:title" content="SATORI ADVERTISING &amp; ENTERTAINMENT — Cinema. Creativity. Technology." />
+  <meta property="og:description" content="An independent creative production studio working across films, advertising, and AI-powered hybrid filmmaking." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/logo-dark.png" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261205" />
+  <link rel="stylesheet" href="css/styles.css?v=20261207" />
 
   <script type="application/ld+json">
   {
@@ -41,566 +40,498 @@
 </head>
 <body>
 
-  <!-- 1. STICKY HEADER -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#hero" class="brand-link" aria-label="Satori Advertising & Entertainment">
-        <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment Logo" class="brand-logo" />
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader" aria-hidden="true">
+    <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment" class="preloader-logo-img" />
+    <div class="preloader-sub">Cinema &nbsp;·&nbsp; Creativity &nbsp;·&nbsp; Technology</div>
+    <div class="preloader-line"></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Satori Advertising & Entertainment Home">
+        <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment" class="nav-brand-img" />
       </a>
 
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-links">
-          <li><a href="#featured" class="nav-link">Featured</a></li>
-          <li><a href="#work" class="nav-link">Archive</a></li>
-          <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
-          <li><a href="#team" class="nav-link">Team</a></li>
-          <li><a href="#clients" class="nav-link">Clients</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
+      <ul class="nav-menu">
+        <li><a href="#about" class="nav-link-custom">About</a></li>
+        <li><a href="#portfolio" class="nav-link-custom">Projects</a></li>
+        <li><a href="#services" class="nav-link-custom">Services</a></li>
+        <li><a href="#hybrid" class="nav-link-custom">AI + Hybrid</a></li>
+        <li><a href="#team" class="nav-link-custom">Team</a></li>
+        <li><a href="#contact" class="nav-cta">Start a Project</a></li>
+      </ul>
 
-      <div class="header-cta">
-        <a href="#contact" class="btn btn-primary btn-sm">Start a Project</a>
-        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
-        </button>
-      </div>
+      <button type="button" id="nav-toggler" class="nav-toggler" aria-label="Toggle navigation">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
     </div>
-  </header>
+  </nav>
 
-  <!-- MOBILE DRAWER -->
-  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile Navigation">
-    <div class="mobile-drawer-head">
-      <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment" class="brand-logo" />
-      <button type="button" id="mobile-close-btn" class="mobile-menu-btn" style="display:inline-flex;" aria-label="Close menu">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  <!-- MOBILE NAV PANEL -->
+  <aside id="mobile-nav-panel" class="mobile-nav-panel" aria-hidden="true" aria-label="Mobile Navigation">
+    <div class="mobile-nav-head">
+      <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment" class="nav-brand-img" style="height:40px;" />
+      <button type="button" id="mobile-nav-close" class="nav-toggler" style="display:inline-flex;" aria-label="Close navigation">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
     </div>
 
-    <ul class="mobile-drawer-list">
-      <li><a href="#featured">Featured Releases</a></li>
-      <li><a href="#work">Complete Work Archive</a></li>
-      <li><a href="#capabilities">Capabilities &amp; Hybrid Lab</a></li>
-      <li><a href="#team">Leadership &amp; Team</a></li>
-      <li><a href="#clients">Client Roster</a></li>
-      <li><a href="#contact">Contact Studio</a></li>
+    <ul class="mobile-nav-links">
+      <li><a href="#about">About Satori</a></li>
+      <li><a href="#portfolio">Featured Projects</a></li>
+      <li><a href="#services">What We Do</a></li>
+      <li><a href="#hybrid">AI + Hybrid Lab</a></li>
+      <li><a href="#recognition">Recognition &amp; OTT</a></li>
+      <li><a href="#team">Team &amp; Clients</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
 
-    <div class="mobile-drawer-foot">
-      <a href="#contact" class="btn btn-accent" style="width:100%;">Start a Project</a>
-      <span style="font-size:12px; color:var(--text-muted); text-align:center;">Kchavan000@gmail.com • +91 8408800532</span>
+    <div class="mobile-nav-foot">
+      <a href="#contact" class="btn-primary-silver" style="width:100%;"><span>Start a Project</span></a>
+      <span style="font-size:0.72rem; color:var(--gray); text-align:center;">satoriientertainment@gmail.com · +91 8408800532</span>
     </div>
   </aside>
 
   <main>
-    <!-- 2. HERO SECTION -->
-    <section id="hero" class="hero">
+    <!-- ===== 01. HERO ===== -->
+    <section id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">Independent Creative Production Studio &nbsp;·&nbsp; India</div>
+        <h1 class="hero-title">
+          Stories Without Boundaries.<br />
+          Cinema. Creativity.<br />
+          <span class="silver">Technology.</span>
+        </h1>
+        <p class="hero-subtitle">
+          An independent creative production studio working across films, advertising and AI-powered hybrid filmmaking. We bring ambitious ideas to life through storytelling, cinematic craft and emerging technologies.
+        </p>
+        <div class="hero-btns">
+          <a href="#portfolio" class="btn-primary-silver"><span>Explore Our Work</span></a>
+          <a href="#contact" class="btn-outline-silver">Start a Project</a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Satori">
+        <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===== 02. ABOUT SATORI ===== -->
+    <section id="about" class="section-pad">
       <div class="container">
-        <div class="hero-grid">
-          <!-- Left: Value Proposition -->
-          <div>
-            <div class="eyebrow">
-              <span class="eyebrow-dot"></span>
-              <span>Satori Advertising &amp; Entertainment</span>
-            </div>
-
-            <h1 class="hero-title">
-              Cinema Craft Meets <span>AI-Hybrid</span> Storytelling.
-            </h1>
-
-            <p class="hero-desc">
-              Founded by filmmaker Karan S. Chavan with over 15 years of filmmaking experience. We produce theatrical features, award-winning AI cinema, AI + live-action hybrid visuals, and high-impact brand films for global audiences.
-            </p>
-
-            <div class="hero-actions">
-              <a href="#work" class="btn btn-primary">
-                <span>Explore Complete Archive</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              <button type="button" class="btn btn-outline" onclick="window.openCinemaPlayer('ai-hybrid-test')">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-                <span>Watch AI Hybrid Reel</span>
-              </button>
-            </div>
-
-            <div class="hero-proof">
-              <div>
-                <div class="proof-num">15+ Years</div>
-                <div class="proof-label">Feature &amp; Brand Direction</div>
-              </div>
-              <div>
-                <div class="proof-num">126 Countries</div>
-                <div class="proof-label">Netflix Worldwide Release</div>
-              </div>
-              <div>
-                <div class="proof-num">56+ Works</div>
-                <div class="proof-label">Features, AI &amp; Brand Films</div>
-              </div>
+        <div class="about-grid">
+          <div class="reveal">
+            <div class="about-img-wrap">
+              <img src="assets/team/karan-chavan.jpg" alt="Karan S. Chavan — Founder of Satori Advertising & Entertainment" loading="lazy" />
+              <div class="about-img-label">Karan S. Chavan &nbsp;·&nbsp; Founder &amp; Filmmaker</div>
             </div>
           </div>
 
-          <!-- Right: Interactive Cinema Reel Switcher -->
-          <div class="hero-reel-panel">
-            <div id="hero-reel-screen" class="hero-reel-screen" role="button" tabindex="0">
-              <img id="hero-reel-img" src="https://i.ytimg.com/vi/nqsoq0Vhs2A/hqdefault.jpg" alt="Imago (2018) Feature Film" class="hero-reel-img" />
-              <div class="hero-reel-overlay">
-                <span id="hero-reel-badge" class="reel-badge">Feature Film • Netflix 126 Countries</span>
-                <div class="reel-bottom-meta">
-                  <div>
-                    <div id="hero-reel-title" class="reel-title">Imago (2018)</div>
-                    <div id="hero-reel-sub" class="reel-sub">Jio MAMI Official Selection • KIFF Best Director</div>
-                  </div>
-                  <div class="reel-play-pill" aria-label="Play screening">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-                  </div>
-                </div>
-              </div>
+          <div class="reveal">
+            <div class="eyebrow">02. About Satori</div>
+            <h2 class="section-title">Where Vision Meets<br />Imagination.</h2>
+            <span class="silver-line"></span>
+
+            <div class="about-text">
+              <p>Satori is an independent film and creative production studio working at the intersection of storytelling, visual artistry and technology.</p>
+              <p>From original films and branded content to AI-powered visual experiences, we bring together creative vision and production expertise to create work that moves beyond conventional boundaries.</p>
+              <p>We believe great filmmaking begins with a compelling idea and comes alive through the right combination of imagination, craft and collaboration.</p>
             </div>
 
-            <div class="hero-reel-switcher" role="tablist" aria-label="Select featured screening">
-              <button type="button" class="reel-switch-btn active" data-reel="imago">
-                <div class="reel-switch-kicker">Feature</div>
-                <div class="reel-switch-name">Imago (2018)</div>
-              </button>
-              <button type="button" class="reel-switch-btn" data-reel="bardovi">
-                <div class="reel-switch-kicker">Theatrical</div>
-                <div class="reel-switch-name">Bardovi (2024)</div>
-              </button>
-              <button type="button" class="reel-switch-btn" data-reel="the-last-wanderer">
-                <div class="reel-switch-kicker">NIFF 2026</div>
-                <div class="reel-switch-name">The Last Wanderer</div>
-              </button>
-              <button type="button" class="reel-switch-btn" data-reel="ai-hybrid-test">
-                <div class="reel-switch-kicker">Hybrid Lab</div>
-                <div class="reel-switch-name">AI + Live-Action</div>
-              </button>
+            <div class="counter-grid">
+              <div>
+                <div class="counter-num"><span class="count" data-target="15">15</span><sup>+</sup></div>
+                <div class="counter-label">Years of Craft</div>
+              </div>
+              <div>
+                <div class="counter-num"><span class="count" data-target="126">126</span></div>
+                <div class="counter-label">Countries on Netflix</div>
+              </div>
+              <div>
+                <div class="counter-num"><span class="count" data-target="20">20</span><sup>+</sup></div>
+                <div class="counter-label">Films &amp; Productions</div>
+              </div>
+              <div>
+                <div class="counter-num"><span class="count" data-target="8">8</span><sup>+</sup></div>
+                <div class="counter-label">Festival Laurels &amp; Awards</div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. CLIENT TRUST WALL (21 BRANDS) -->
-    <section id="clients" class="clients-trust-bar">
-      <div class="container">
-        <div class="trust-label">Trusted by Global Enterprises, Institutions &amp; Consumer Brands</div>
-        <div id="clients-grid-container" class="clients-logo-grid">
-          <!-- Populated dynamically by js/app.js -->
-        </div>
-      </div>
-    </section>
+    <div class="divider"></div>
 
-    <!-- 4. FLAGSHIP PRODUCTIONS BENTO -->
-    <section id="featured" class="section">
+    <!-- ===== 03. FEATURED PROJECTS ===== -->
+    <section id="portfolio" class="section-pad">
       <div class="container">
-        <div class="section-head-row">
+        <div class="portfolio-header reveal">
           <div>
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Selected Highlights</span></div>
-            <h2 class="section-heading">Flagship Cinema &amp; Originals</h2>
+            <div class="eyebrow">03. Featured Projects</div>
+            <h2 class="section-title">Stories We've<br />Brought to Life.</h2>
+            <span class="silver-line"></span>
             <p class="section-sub">
-              Theatrical features, international festival selections, award-winning AI cinema, and AI bio docu-fiction.
-            </p>
-          </div>
-          <a href="#work" class="btn btn-outline btn-sm">View All 56 Works</a>
-        </div>
-
-        <div class="flagship-grid">
-          <!-- Imago (Wide) -->
-          <article class="flagship-card is-wide" role="button" tabindex="0" onclick="window.openCinemaPlayer('imago')">
-            <div class="flagship-media">
-              <img src="https://i.ytimg.com/vi/nqsoq0Vhs2A/hqdefault.jpg" alt="Imago (2018) Marathi Feature Film" loading="lazy" />
-              <div class="flagship-media-overlay">
-                <span class="flagship-tag gold">Netflix • 126 Countries</span>
-                <span class="play-circle-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
-              </div>
-            </div>
-            <div class="flagship-body">
-              <div class="flagship-kicker">Feature Film • 2018 • Marathi</div>
-              <h3 class="flagship-title">Imago</h3>
-              <p class="flagship-desc">
-                Premiered at Jio MAMI Mumbai Film Festival (2018) before its worldwide release on Netflix (2019–2022) and Waves OTT. Winner of Best Director &amp; Public Choice Award at KIFF (2019) and Honorable Jury Mention at Dadasaheb Phalke Film Festival.
-              </p>
-              <div class="flagship-foot">
-                <span>Watch Official Trailer</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </div>
-            </div>
-          </article>
-
-          <!-- Bardovi (Wide) -->
-          <article class="flagship-card is-wide" role="button" tabindex="0" onclick="window.openCinemaPlayer('bardovi')">
-            <div class="flagship-media">
-              <img src="https://i.ytimg.com/vi/r-jUhQPBJgs/hqdefault.jpg" alt="Bardovi (2024) Hindi Feature Film" loading="lazy" />
-              <div class="flagship-media-overlay">
-                <span class="flagship-tag gold">India &amp; UK Theatrical • Waves OTT</span>
-                <span class="play-circle-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
-              </div>
-            </div>
-            <div class="flagship-body">
-              <div class="flagship-kicker">Feature Film • 2024 • Hindi</div>
-              <h3 class="flagship-title">Bardovi</h3>
-              <p class="flagship-desc">
-                Hindi-language supernatural thriller released theatrically in India and selected cinemas in the United Kingdom before streaming globally on Waves OTT—rooted in Indian culture and atmospheric genre storytelling.
-              </p>
-              <div class="flagship-foot">
-                <span>Watch Official Trailer</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </div>
-            </div>
-          </article>
-
-          <!-- Chikeezing -->
-          <article class="flagship-card" role="button" tabindex="0" onclick="window.openCinemaPlayer('chikeezing')">
-            <div class="flagship-media">
-              <img src="https://i.ytimg.com/vi/z-lSYpghmAg/hqdefault.jpg" alt="Chikeezing Marathi Feature Film" loading="lazy" />
-              <div class="flagship-media-overlay">
-                <span class="flagship-tag">Co-Producer • Satori</span>
-                <span class="play-circle-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
-              </div>
-            </div>
-            <div class="flagship-body">
-              <div class="flagship-kicker">Feature • Dir. Rajendra Bagate</div>
-              <h3 class="flagship-title">Chikeezing</h3>
-              <p class="flagship-desc">
-                A Marathi feature film co-produced by Satori Entertainment—a tender coming-of-age story told through the curious eyes of a young boy and his dreams of a world beyond his own.
-              </p>
-              <div class="flagship-foot">
-                <span>Watch Trailer</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </div>
-            </div>
-          </article>
-
-          <!-- The Last Wanderer -->
-          <article class="flagship-card" role="button" tabindex="0" onclick="window.openCinemaPlayer('the-last-wanderer')">
-            <div class="flagship-media">
-              <img src="https://i.ytimg.com/vi/rz29KnNttIU/hqdefault.jpg" alt="The Last Wanderer AI Short Film" loading="lazy" />
-              <div class="flagship-media-overlay">
-                <span class="flagship-tag gold">Best AI Film • NIFF 2026</span>
-                <span class="play-circle-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
-              </div>
-            </div>
-            <div class="flagship-body">
-              <div class="flagship-kicker">AI Cinema • AI Summit New Delhi</div>
-              <h3 class="flagship-title">The Last Wanderer</h3>
-              <p class="flagship-desc">
-                Showcased alongside Maun at the AI Summit in New Delhi and awarded Best AI Film at the Nagpur International Film Festival (2026).
-              </p>
-              <div class="flagship-foot">
-                <span>Watch AI Film</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </div>
-            </div>
-          </article>
-
-          <!-- Santosh Davakhar -->
-          <article class="flagship-card" role="button" tabindex="0" onclick="window.openCinemaPlayer('davakhar-bio')">
-            <div class="flagship-media">
-              <img src="https://i.ytimg.com/vi/GHKThRNOjRs/hqdefault.jpg" alt="Santosh Davakhar AI Bio Docu-Fiction" loading="lazy" />
-              <div class="flagship-media-overlay">
-                <span class="flagship-tag">AI Bio Docu-Fiction</span>
-                <span class="play-circle-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
-              </div>
-            </div>
-            <div class="flagship-body">
-              <div class="flagship-kicker">AI-Generated Docu-Fiction</div>
-              <h3 class="flagship-title">Santosh Davakhar</h3>
-              <p class="flagship-desc">
-                Exploring the life and journey of Santosh Davakhar, director of Gondhal (India's Official Entry for the Oscars), through cinematic AI storytelling.
-              </p>
-              <div class="flagship-foot">
-                <span>Watch Docu-Fiction</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. COMPLETE INTERACTIVE WORK ARCHIVE -->
-    <section id="work" class="section section-alt">
-      <div class="container">
-        <div class="section-head-row" style="margin-bottom:28px;">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Studio Archive</span></div>
-            <h2 class="section-heading">Complete Production Catalogue</h2>
-            <p class="section-sub">
-              Browse all feature films, 22 AI short films, 30 brand &amp; corporate campaigns, and our AI + live-action hybrid test reel.
+              A selection of films, campaigns and creative experiments that reflect our approach to visual storytelling. Click any project to open its dedicated case study.
             </p>
           </div>
         </div>
 
-        <div class="archive-toolbar">
-          <div class="filter-pills" role="tablist" aria-label="Filter productions">
-            <button type="button" class="filter-pill active" data-filter="all">All <span class="pill-count"></span></button>
-            <button type="button" class="filter-pill" data-filter="feature">Feature Films <span class="pill-count"></span></button>
-            <button type="button" class="filter-pill" data-filter="ai">AI Short Films <span class="pill-count"></span></button>
-            <button type="button" class="filter-pill" data-filter="commercial">Brand &amp; Corporate <span class="pill-count"></span></button>
-            <button type="button" class="filter-pill" data-filter="hybrid">AI + Hybrid <span class="pill-count"></span></button>
-          </div>
-
-          <div class="archive-right-controls">
-            <input type="search" id="archive-search" class="search-input" placeholder="Search project or client..." aria-label="Search projects" />
-            <div class="view-toggle" aria-label="View mode">
-              <button type="button" class="view-btn active" data-view="grid">Grid</button>
-              <button type="button" class="view-btn" data-view="list">Index</button>
-            </div>
-          </div>
+        <div class="filter-btns" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="feature">Feature Films</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI Cinema</button>
+          <button type="button" class="filter-btn" data-filter="live-action">Live Action Commercials &amp; Brand Films</button>
+          <button type="button" class="filter-btn" data-filter="ai-commercial">AI Commercials &amp; Brand Films</button>
+          <button type="button" class="filter-btn" data-filter="hybrid">Hybrid Productions</button>
         </div>
 
-        <div id="work-archive-container" class="archive-grid">
+        <div id="portfolio-grid" class="portfolio-grid">
           <!-- Rendered dynamically by js/app.js -->
         </div>
 
-        <div id="archive-load-more" class="archive-load-more" style="display:none;">
-          <button type="button" id="load-more-btn" class="btn btn-outline">Show All Productions</button>
+        <div id="portfolio-load-wrap" class="portfolio-load-wrap" style="display:none;">
+          <button type="button" id="portfolio-load-btn" class="btn-outline-silver">Load All Projects</button>
         </div>
       </div>
     </section>
 
-    <!-- 6. CAPABILITIES, AI + HYBRID PRODUCTION, SLATE & RECOGNITION -->
-    <section id="capabilities" class="section">
+    <div class="divider"></div>
+
+    <!-- ===== 04. WHAT WE DO / SERVICES ===== -->
+    <section id="services" class="section-pad">
       <div class="container">
-        <div class="section-head-row">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Capabilities &amp; Craft</span></div>
-            <h2 class="section-heading">What Satori Builds</h2>
-            <p class="section-sub">
-              Combining traditional narrative direction and cinematography with next-generation generative workflows.
-            </p>
-          </div>
+        <div class="reveal" style="text-align:center;">
+          <div class="eyebrow">04. What We Do</div>
+          <h2 class="section-title">Our Studio Capabilities</h2>
+          <span class="silver-line centered"></span>
+          <p class="section-sub" style="margin:0 auto;">
+            We combine creative development, production expertise and emerging technologies to deliver compelling visual experiences across multiple formats.
+          </p>
         </div>
 
-        <div class="capabilities-grid">
-          <div class="capability-card">
-            <div class="capability-num">01</div>
-            <h3 class="capability-title">Feature Film Production</h3>
-            <p class="capability-desc">
-              End-to-end feature development, directing, and co-production with proven theatrical and global OTT distribution (Netflix, Waves OTT).
-            </p>
-          </div>
-          <div class="capability-card">
-            <div class="capability-num">02</div>
-            <h3 class="capability-title">AI Cinema &amp; Docu-Fiction</h3>
-            <p class="capability-desc">
-              Award-winning generative short films, mythic concept worlds, and AI bio docu-fiction showcased at AI Summit New Delhi &amp; NIFF 2026.
-            </p>
-          </div>
-          <div class="capability-card">
-            <div class="capability-num">03</div>
-            <h3 class="capability-title">Brand &amp; Corporate Films</h3>
-            <p class="capability-desc">
-              Broadcast commercials, lifestyle brand films, and digital campaign reels for banking, real estate, infrastructure, healthcare, and wellness brands.
-            </p>
-          </div>
-          <div class="capability-card">
-            <div class="capability-num">04</div>
-            <h3 class="capability-title">AI + Live-Action Hybrid</h3>
-            <p class="capability-desc">
-              Seamless integration of real-world cinematography with AI-generated environments and characters for scalable, distinctive aesthetics.
-            </p>
-          </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+              <span class="service-num">01</span>
+            </div>
+            <h3 class="service-title">Film &amp; Entertainment</h3>
+            <p class="service-desc">Complete script-to-screen production of feature films, series, documentaries, original IP and co-production, specializing in folklore horror, supernatural mystery, and character-driven drama.</p>
+            <ul class="service-points">
+              <li>Theatrical &amp; Global OTT Release (Netflix, Amazon Prime, Waves)</li>
+              <li>Full Cast, Crew &amp; Location Production Across India</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span class="service-num">02</span>
+            </div>
+            <h3 class="service-title">Advertising &amp; Commercials</h3>
+            <p class="service-desc">TVCs, digital campaigns, brand films, product films and branded storytelling engineered for emotional resonance, brand authority, and measurable action.</p>
+            <ul class="service-points">
+              <li>Banking, Real Estate, Infrastructure, Wellness &amp; FMCG</li>
+              <li>Broadcast &amp; Digital Formats (16:9 &amp; 9:16)</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span class="service-num">03</span>
+            </div>
+            <h3 class="service-title">AI &amp; Hybrid Production</h3>
+            <p class="service-desc">AI films, generative content, AI + live-action production, virtual environments, rapid visual look-development, and generative pre-visualization.</p>
+            <ul class="service-points">
+              <li>Award-Winning AI Cinema (NIFF 2026 Winner)</li>
+              <li>AI Bio Docu-Fiction &amp; Mythological World Design</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              <span class="service-num">04</span>
+            </div>
+            <h3 class="service-title">Original IP &amp; Script Architecture</h3>
+            <p class="service-desc">Crafting original intellectual property universes rooted in rich cultural folklore, psychological intrigue, and multi-format adaptations.</p>
+            <ul class="service-points">
+              <li>Mythological Folklore &amp; Supernatural Screenwriting</li>
+              <li>Multi-Lingual Adaptation (Hindi, Marathi, English)</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <span class="service-num">05</span>
+            </div>
+            <h3 class="service-title">Post-Production &amp; Visual Craft</h3>
+            <p class="service-desc">Editing, colour grading, sound design, compositing, VFX and final finishing for theatrical, broadcast, and streaming platforms.</p>
+            <ul class="service-points">
+              <li>Seamless AI &amp; Live-Action Compositing</li>
+              <li>Cinema-Grade Soundscapes &amp; Colour Finishing</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span class="service-num">06</span>
+            </div>
+            <h3 class="service-title">Festival &amp; Global Distribution</h3>
+            <p class="service-desc">International film festival packaging, curation, and release pathways spanning Indian cinemas, UK theatres, and worldwide OTT platforms.</p>
+            <ul class="service-points">
+              <li>Jio MAMI, NFDC Film Bazaar, Chicago SAFF &amp; NIFF</li>
+              <li>126-Country Global Streaming Reach</li>
+            </ul>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <!-- AI + Live-Action Hybrid Production Spotlight -->
-        <div class="hybrid-panel">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Hybrid Production Pipeline</span></div>
-            <h3 class="section-heading" style="font-size:clamp(1.6rem, 2.8vw, 2.25rem);">AI + Live-Action Hybrid Production</h3>
-            <p class="section-sub" style="margin-bottom:24px;">
-              We combine the creative possibilities of artificial intelligence with the craft of live-action filmmaking to create visually compelling, high-impact content. From AI-generated environments and characters to real-world cinematography and seamless visual integration, our hybrid approach offers greater creative flexibility, distinctive aesthetics and innovative production possibilities across films, commercials and branded content.
-            </p>
-            <button type="button" class="btn btn-accent" onclick="window.openCinemaPlayer('ai-hybrid-test')">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-              <span>Watch AI Hybrid Test Video</span>
-            </button>
+    <div class="divider"></div>
+
+    <!-- ===== 05. AI + LIVE-ACTION HYBRID PRODUCTION ===== -->
+    <section id="hybrid" class="section-pad">
+      <div class="container">
+        <div class="hybrid-grid">
+          <div class="reveal">
+            <div class="eyebrow">05. AI + Live-Action Hybrid Production</div>
+            <h2 class="section-title">Expanding the Possibilities<br />of Filmmaking.</h2>
+            <span class="silver-line"></span>
+
+            <div class="about-text">
+              <p>We combine the craft of traditional filmmaking with the possibilities of artificial intelligence and emerging production technologies. From AI-generated worlds to live-action and generative visual integration, our hybrid approach opens new creative possibilities while making production more adaptable, efficient and scalable.</p>
+              <p>From AI-generated environments and characters to real-world cinematography and seamless visual integration, our hybrid pipeline serves films, commercials and branded content.</p>
+            </div>
+
+            <div style="margin-top:2rem; display:flex; flex-wrap:wrap; gap:1rem;">
+              <button type="button" class="btn-primary-silver" onclick="window.openCaseStudy('ai-hybrid-test')">
+                <span>Explore AI + Hybrid Production</span>
+              </button>
+              <button type="button" class="btn-outline-silver" onclick="window.jumpToCategory('hybrid')">
+                Filter Hybrid Work
+              </button>
+            </div>
           </div>
 
-          <div class="hybrid-thumb" role="button" tabindex="0" onclick="window.openCinemaPlayer('ai-hybrid-test')">
-            <img src="https://i.ytimg.com/vi/jMLfRd0auaA/hqdefault.jpg" alt="AI Hybrid Production Test Video" loading="lazy" />
-            <div class="flagship-media-overlay">
-              <span class="flagship-tag gold">Hybrid Test Reel</span>
-              <span class="play-circle-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
+          <div class="reveal">
+            <div class="hybrid-stage" role="button" tabindex="0" onclick="window.openCaseStudy('ai-hybrid-test')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.openCaseStudy('ai-hybrid-test');}">
+              <img src="https://i.ytimg.com/vi/jMLfRd0auaA/hqdefault.jpg" alt="AI + Live-Action Hybrid Production Test Video" loading="lazy" />
+              <div class="hybrid-stage-overlay">
+                <span class="hybrid-play-badge">AI Hybrid Test Video</span>
+                <div class="hybrid-stage-bottom">
+                  <div>
+                    <div style="font-family:var(--font-display); font-size:1.75rem; letter-spacing:0.05em;">AI + LIVE-ACTION HYBRID</div>
+                    <div style="font-size:0.78rem; color:rgba(245,245,240,0.72);">Generative Environments &amp; Real-World Cinematography</div>
+                  </div>
+                  <span class="play-circle-btn" aria-label="Play AI Hybrid Test Video">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Upcoming Feature Slate + Selected Recognition -->
-        <div class="slate-recognition-grid">
-          <div class="slate-box">
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Active Slate</span></div>
-            <h3 class="section-heading" style="font-size:1.6rem; margin-bottom:8px;">Features In Development</h3>
+    <!-- ===== 06. CREATIVE PHILOSOPHY PARALLAX QUOTE ===== -->
+    <section id="parallax" aria-label="Creative Philosophy">
+      <div class="parallax-overlay" aria-hidden="true"></div>
+      <div class="parallax-content reveal">
+        <p class="parallax-quote">
+          “Technology expands what we can create. <em>Storytelling gives it a reason to exist.</em>”
+        </p>
+        <div class="parallax-attr">06. Creative Philosophy &nbsp;·&nbsp; Satori Advertising &amp; Entertainment</div>
+      </div>
+    </section>
 
-            <div class="slate-entry">
-              <div class="slate-badge">Hindi • Mythological Horror Thriller</div>
-              <h4 class="slate-title">LANGADI: Rise of the Curse</h4>
-              <p class="slate-text">
-                A Hindi mythological horror thriller inspired by Indian folklore, building original intellectual property while advancing AI-assisted filmmaking workflows that bridge artistic vision with technological innovation.
-              </p>
-            </div>
+    <!-- ===== RECOGNITION, OTT RELEASES & SLATE ===== -->
+    <section id="recognition" class="section-pad">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">OTT &amp; Theatrical Releases</div>
+          <h2 class="section-title">Global Distribution &amp; Streaming</h2>
+          <span class="silver-line"></span>
+        </div>
 
-            <div class="slate-entry">
-              <div class="slate-badge">Marathi • Contemporary Drama</div>
-              <h4 class="slate-title">Dear Sakhi</h4>
-              <p class="slate-text">
-                A Marathi feature exploring contemporary human relationships through grounded storytelling paired with next-generation production craft.
-              </p>
-            </div>
+        <div class="ott-grid reveal">
+          <div class="ott-card" role="button" tabindex="0" onclick="window.openCaseStudy('imago')">
+            <div class="ott-platform">Netflix (126 Countries) · Waves OTT</div>
+            <h3 class="ott-title">Imago</h3>
+            <p class="ott-desc">Streamed worldwide on Netflix (2019–2022) and currently available on Waves OTT.</p>
           </div>
+          <div class="ott-card" role="button" tabindex="0" onclick="window.openCaseStudy('bardovi')">
+            <div class="ott-platform">India &amp; UK Theatrical · Waves OTT</div>
+            <h3 class="ott-title">Bardovi</h3>
+            <p class="ott-desc">Theatrical release in India and selected UK cinemas before global streaming on Waves OTT.</p>
+          </div>
+          <div class="ott-card" role="button" tabindex="0" onclick="window.openCaseStudy('bol-bol-rani')">
+            <div class="ott-platform">India &amp; Global · Amazon Prime OTT</div>
+            <h3 class="ott-title">Bol Bol Rani</h3>
+            <p class="ott-desc">Theatrical release in India and selected cinemas worldwide before global streaming on Amazon Prime OTT.</p>
+          </div>
+          <div class="ott-card" role="button" tabindex="0" onclick="window.openCaseStudy('chikeezing')">
+            <div class="ott-platform">Theatrical Release · India</div>
+            <h3 class="ott-title">Chikeezing</h3>
+            <p class="ott-desc">Directed by Rajendra Bagate, co-produced by Satori Entertainment; released theatrically in India.</p>
+          </div>
+        </div>
 
-          <div class="recognition-box">
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Awards &amp; Releases</span></div>
-            <h3 class="section-heading" style="font-size:1.6rem; margin-bottom:8px;">Selected Recognition</h3>
+        <div class="recognition-split">
+          <div class="reveal">
+            <div class="eyebrow">Selected Recognition</div>
+            <h3 class="section-title" style="font-size:2rem; margin-bottom:1.5rem;">Festival Honors &amp; Showcases</h3>
             <ul class="recognition-list">
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Best AI Film Award — Nagpur International Film Festival (2026) for <em>The Last Wanderer</em></span>
-              </li>
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Official Showcase — AI Summit, New Delhi (<em>Maun</em> &amp; <em>The Last Wanderer</em>)</span>
-              </li>
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Best Director &amp; Public Choice Award (Best Film) — Kolhapur International Film Festival (2019)</span>
-              </li>
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Honorable Jury Mention — Dadasaheb Phalke Film Festival (2019)</span>
-              </li>
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Official Selection &amp; Oxfam Award Nominee — Jio MAMI Mumbai Film Festival (2018)</span>
-              </li>
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Official Selection — NFDC Film Bazaar Goa (2018), Jagran Film Festival (2019), 10th Chicago South Asian Film Festival</span>
-              </li>
-              <li class="recognition-item">
-                <svg class="recognition-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span><em>Imago</em> streamed worldwide on Netflix (126 countries, 2019–2022) &amp; Waves OTT; <em>Bardovi</em> released theatrically in India &amp; UK cinemas before Waves OTT</span>
-              </li>
+              <li class="recognition-item"><span class="recognition-num">01</span><span>Official Selection — NFDC Film Bazaar, Goa (2018) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">02</span><span>Official Selection — Jio MAMI Mumbai Film Festival (2018) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">03</span><span>Oxfam Award Nominee — Jio MAMI Mumbai Film Festival (2018) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">04</span><span>Best Director — Kolhapur International Film Festival (2019) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">05</span><span>Public Choice Award (Best Film) — Kolhapur International Film Festival (2019) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">06</span><span>Honorable Jury Mention — Dadasaheb Phalke Film Festival (2019) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">07</span><span>Official Selection — Jagran Film Festival (2019) · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">08</span><span>Official Selection — 10th Chicago South Asian Film Festival · <em>Imago</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">09</span><span>Official Showcase — AI Summit, New Delhi · <em>Maun</em> &amp; <em>The Last Wanderer</em></span></li>
+              <li class="recognition-item"><span class="recognition-num">10</span><span>Best AI Film Award — Nagpur International Film Festival (2026) · <em>The Last Wanderer</em></span></li>
             </ul>
           </div>
+
+          <div class="reveal">
+            <div class="eyebrow">Upcoming Slate</div>
+            <h3 class="section-title" style="font-size:2rem; margin-bottom:1.5rem;">Features In Development</h3>
+
+            <div class="slate-card">
+              <div class="slate-kicker">Hindi · Mythological Horror Thriller</div>
+              <h4 class="slate-title">LANGADI: Rise of the Curse</h4>
+              <p class="slate-desc">A Hindi mythological horror thriller inspired by Indian folklore, building original IP while advancing AI-assisted filmmaking workflows.</p>
+            </div>
+
+            <div class="slate-card">
+              <div class="slate-kicker">Marathi · Contemporary Feature</div>
+              <h4 class="slate-title">Dear Sakhi</h4>
+              <p class="slate-desc">A Marathi feature exploring contemporary human relationships, bridging grounded emotional storytelling with next-generation production craft.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. LEADERSHIP & TEAM -->
-    <section id="team" class="section section-alt">
+    <div class="divider"></div>
+
+    <!-- ===== OUR CLIENTS ===== -->
+    <section id="clients" class="section-pad">
       <div class="container">
-        <div class="section-head-row">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Leadership</span></div>
-            <h2 class="section-heading">The Team Behind Satori</h2>
-            <p class="section-sub">
-              Filmmakers, creative directors, strategists, and cinematographers uniting decades of experience across cinema, gaming, theatre, advertising, and AI production.
-            </p>
-          </div>
+        <div class="reveal" style="text-align:center;">
+          <div class="eyebrow">Our Clients</div>
+          <h2 class="section-title">Brands &amp; Organizations We've Partnered With</h2>
+          <span class="silver-line centered"></span>
         </div>
 
-        <div id="team-grid-container" class="team-grid">
+        <div id="clients-grid" class="clients-grid reveal">
           <!-- Rendered dynamically by js/app.js -->
         </div>
       </div>
     </section>
 
-    <!-- 8. CONTACT SECTION -->
-    <section id="contact" class="section">
+    <div class="divider"></div>
+
+    <!-- ===== TEAM ===== -->
+    <section id="team" class="section-pad">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">Leadership &amp; Team</div>
+          <h2 class="section-title">The Minds Behind Satori</h2>
+          <span class="silver-line"></span>
+          <p class="section-sub">
+            Filmmakers, creative directors, strategists, brand leaders, and cinematographers uniting decades of experience across cinema, theatre, gaming, and advertising.
+          </p>
+        </div>
+
+        <div id="team-grid" class="team-grid">
+          <!-- Rendered dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section-pad">
       <div class="container">
         <div class="contact-grid">
-          <div>
-            <div class="eyebrow"><span class="eyebrow-dot"></span><span>Collaborate</span></div>
-            <h2 class="section-heading">Let's Build Something Remarkable.</h2>
+          <div class="reveal">
+            <div class="eyebrow">Start a Conversation</div>
+            <h2 class="section-title">Get In Touch</h2>
+            <span class="silver-line"></span>
             <p class="section-sub">
-              Whether commissioning a brand film, exploring an AI + live-action hybrid campaign, or partnering on a feature film, reach out directly to Karan S. Chavan and the Satori team.
+              Whether developing an original feature, commissioning an AI or live-action commercial, or exploring a hybrid production, connect directly with our studio.
             </p>
 
-            <div class="contact-cards">
-              <a href="tel:+918408800532" class="contact-item">
-                <div class="contact-icon-wrap">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                </div>
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <svg class="contact-info-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                 <div>
-                  <div class="contact-label">Phone / WhatsApp</div>
-                  <div class="contact-val">+91 8408800532</div>
+                  <strong>Founder</strong>
+                  <span>Karan S Chavan — Satori Advertising &amp; Entertainment</span>
                 </div>
-              </a>
-
-              <a href="mailto:Kchavan000@gmail.com" class="contact-item">
-                <div class="contact-icon-wrap">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg class="contact-info-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 <div>
-                  <div class="contact-label">Founder Direct</div>
-                  <div class="contact-val">Kchavan000@gmail.com</div>
+                  <strong>Phone / WhatsApp</strong>
+                  <a href="tel:+918408800532">+91 8408800532</a>
                 </div>
-              </a>
-
-              <a href="mailto:satoriientertainment@gmail.com" class="contact-item">
-                <div class="contact-icon-wrap">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg class="contact-info-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <div>
-                  <div class="contact-label">Studio Inquiries</div>
-                  <div class="contact-val">satoriientertainment@gmail.com</div>
+                  <strong>Direct Email</strong>
+                  <a href="mailto:Kchavan000@gmail.com">Kchavan000@gmail.com</a>
                 </div>
-              </a>
-
-              <div class="contact-item">
-                <div class="contact-icon-wrap">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg class="contact-info-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <div>
-                  <div class="contact-label">Studio Base</div>
-                  <div class="contact-val">Kolhapur, Maharashtra, India</div>
+                  <strong>Studio Email</strong>
+                  <a href="mailto:satoriientertainment@gmail.com">satoriientertainment@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg class="contact-info-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>Studio Base</strong>
+                  <span>Kolhapur, Maharashtra, India</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="contact-form-card">
-            <h3 style="font-size:1.35rem; font-weight:700; margin-bottom:22px;">Start a Project Brief</h3>
-
-            <form id="satori-contact-form" novalidate>
-              <div class="form-grid-2">
-                <div class="form-group">
-                  <label for="contact-name" class="form-label">Name *</label>
-                  <input type="text" id="contact-name" class="form-control" placeholder="Your name" required />
-                </div>
-                <div class="form-group">
-                  <label for="contact-company" class="form-label">Company / Agency</label>
-                  <input type="text" id="contact-company" class="form-control" placeholder="Organization name" />
-                </div>
+          <div class="reveal">
+            <form id="satori-contact-form" class="contact-form" novalidate>
+              <input type="text" id="contact-name" placeholder="Your Name *" required />
+              <input type="text" id="contact-company" placeholder="Company / Brand / Studio" />
+              <input type="email" id="contact-email" placeholder="Email Address *" required />
+              <select id="contact-type" aria-label="Project Type">
+                <option value="Feature Film / Co-Production">Feature Film / Co-Production</option>
+                <option value="Live Action Commercial & Brand Film">Live Action Commercial &amp; Brand Film</option>
+                <option value="AI Commercial & Brand Film">AI Commercial &amp; Brand Film</option>
+                <option value="AI Cinema / Hybrid Production">AI Cinema / Hybrid Production</option>
+              </select>
+              <textarea id="contact-message" placeholder="Tell us about your project, timeline, and vision *" required></textarea>
+              <div class="contact-form-actions">
+                <button type="submit" class="btn-primary-silver"><span>Send Message &nbsp;&rarr;</span></button>
+                <button type="button" id="whatsapp-direct-btn" class="btn-outline-silver">WhatsApp Direct</button>
               </div>
-
-              <div class="form-grid-2">
-                <div class="form-group">
-                  <label for="contact-email" class="form-label">Email *</label>
-                  <input type="email" id="contact-email" class="form-control" placeholder="you@company.com" required />
-                </div>
-                <div class="form-group">
-                  <label for="contact-type" class="form-label">Project Type</label>
-                  <select id="contact-type" class="form-control">
-                    <option value="Feature Film / Co-Production">Feature Film / Co-Production</option>
-                    <option value="Brand Film / Commercial">Brand Film / Commercial</option>
-                    <option value="AI + Live-Action Hybrid">AI + Live-Action Hybrid</option>
-                    <option value="AI Short Film / Docu-Fiction">AI Short Film / Docu-Fiction</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="contact-message" class="form-label">Project Brief *</label>
-                <textarea id="contact-message" class="form-control" placeholder="Tell us about your project, timeline, and goals..." required></textarea>
-              </div>
-
-              <div class="form-actions">
-                <button type="submit" class="btn btn-accent">Send Studio Inquiry</button>
-                <button type="button" id="whatsapp-direct-btn" class="btn btn-outline">Chat on WhatsApp</button>
-              </div>
-
               <div id="form-status" class="form-feedback" role="alert"></div>
             </form>
           </div>
@@ -609,82 +540,91 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
+  <!-- ===== FOOTER ===== -->
+  <footer>
     <div class="container">
       <div class="footer-top">
         <div>
-          <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment Logo" class="brand-logo" style="height:40px;" />
-          <p class="footer-brand-desc">
-            Satori Advertising &amp; Entertainment is an Indian film production and creative studio founded by Karan S. Chavan, uniting feature filmmaking, brand storytelling, and AI-hybrid craft.
-          </p>
+          <img src="assets/logo-dark.png" alt="Satori Advertising & Entertainment" class="footer-logo-img" />
+          <div class="footer-tagline">Cinema · Creativity · Technology</div>
+          <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#hybrid">AI + Hybrid</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+          </div>
         </div>
 
-        <div>
-          <div class="footer-heading">Explore</div>
-          <ul class="footer-list">
-            <li><a href="#featured">Featured Releases</a></li>
-            <li><a href="#work">Complete Archive</a></li>
-            <li><a href="#capabilities">Capabilities &amp; Hybrid Lab</a></li>
-            <li><a href="#team">Team</a></li>
-            <li><a href="#clients">Clients</a></li>
-          </ul>
+        <div class="footer-center-text">
+          An independent creative production studio working across films, advertising and AI-powered hybrid filmmaking.
         </div>
 
-        <div>
-          <div class="footer-heading">Direct Contact</div>
-          <ul class="footer-list">
-            <li><a href="tel:+918408800532">+91 8408800532</a></li>
-            <li><a href="mailto:Kchavan000@gmail.com">Kchavan000@gmail.com</a></li>
-            <li><a href="mailto:satoriientertainment@gmail.com">satoriientertainment@gmail.com</a></li>
-            <li>Kolhapur, Maharashtra, India</li>
-          </ul>
+        <div class="footer-center-text">
+          <div><a href="tel:+918408800532">+91 8408800532</a></div>
+          <div><a href="mailto:Kchavan000@gmail.com">Kchavan000@gmail.com</a></div>
+          <div><a href="mailto:satoriientertainment@gmail.com">satoriientertainment@gmail.com</a></div>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>&copy; 2026 Satori Advertising &amp; Entertainment. All rights reserved.</span>
-        <a href="#hero">Back to top &uarr;</a>
+        <span>Kolhapur &amp; Mumbai, Maharashtra, India</span>
       </div>
     </div>
   </footer>
 
-  <!-- CINEMA VIDEO MODAL -->
-  <div id="cinema-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cinema-title">
-    <div class="cinema-dialog">
-      <div id="cinema-stage" class="cinema-stage">
-        <span class="cinema-loading-hint">Loading Screening...</span>
-        <div id="cinema-iframe-wrap" style="position:relative; z-index:1; width:100%; height:100%;"></div>
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button type="button" id="scrollTop" aria-label="Scroll to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- ===== DEDICATED CASE STUDY MODAL ===== -->
+  <div id="case-study-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cs-title">
+    <div class="case-study-dialog">
+      <div class="case-study-topbar">
+        <span id="cs-kicker" class="case-study-kicker">Case Study</span>
+        <button type="button" id="cs-close-btn" class="case-study-close">Close [Esc]</button>
       </div>
-      <div class="cinema-footer-bar">
-        <div class="cinema-meta">
-          <div id="cinema-client" class="cinema-kicker"></div>
-          <div id="cinema-title" class="cinema-title"></div>
-          <div id="cinema-desc" class="cinema-desc"></div>
+      <div class="case-study-stage">
+        <span class="case-study-loading">Loading Screening...</span>
+        <div id="cs-iframe-wrap" style="position:relative; z-index:1; width:100%; height:100%;"></div>
+      </div>
+      <div class="case-study-content">
+        <div>
+          <h2 id="cs-title" class="case-study-title"></h2>
+          <p id="cs-desc" class="case-study-desc"></p>
+          <a id="cs-external-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline-silver" style="padding:0.7rem 1.5rem;">Open Original Link &nearr;</a>
+
+          <div id="cs-related-wrap" class="case-related-wrap" style="display:none;">
+            <div class="meta-key">Campaign Films &amp; Editions</div>
+            <div id="cs-related-pills" class="case-related-pills"></div>
+          </div>
         </div>
-        <div class="cinema-actions">
-          <a id="cinema-ext-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open External</a>
-          <button type="button" id="cinema-close-btn" class="btn btn-primary btn-sm">Close [Esc]</button>
+
+        <div>
+          <ul id="cs-meta-list" class="case-study-meta-list"></ul>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- TEAM BIO MODAL -->
+  <!-- ===== TEAM BIO MODAL ===== -->
   <div id="bio-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="bio-modal-name">
     <div class="bio-dialog">
-      <div class="bio-header">
+      <div class="bio-dialog-head">
         <img id="bio-modal-avatar" src="assets/team/karan-chavan.jpg" alt="" class="bio-avatar" />
         <div style="flex:1;">
-          <div id="bio-modal-role" class="team-role-pill"></div>
-          <h3 id="bio-modal-name" class="team-name" style="font-size:1.5rem;"></h3>
+          <div id="bio-modal-role" class="team-role"></div>
+          <h3 id="bio-modal-name" class="team-name" style="margin-bottom:0;"></h3>
         </div>
-        <button type="button" id="bio-close-btn" class="btn btn-outline btn-sm">Close</button>
+        <button type="button" id="bio-close-btn" class="case-study-close">Close</button>
       </div>
       <div id="bio-modal-body" class="bio-body"></div>
     </div>
   </div>
 
-  <script src="js/app.js?v=20261205"></script>
+  <script src="js/app.js?v=20261207"></script>
 </body>
 </html>
