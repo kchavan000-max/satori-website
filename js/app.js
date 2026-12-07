@@ -306,6 +306,84 @@ const PROJECTS = [
 
   // --- LIVE ACTION COMMERCIALS & BRAND FILMS (10) ---
   {
+    id: "nokia-lumia",
+    title: "Nokia Lumia",
+    category: "live-action",
+    categoryLabel: "Live Action Commercial",
+    client: "Nokia",
+    format: "Live-Action Corporate Film",
+    thumb: "assets/thumbnails/nokia-lumia.jpg",
+    desc: "Live-action corporate commercial work for Nokia Lumia.",
+    sourceType: "drive",
+    driveId: "1Wtk41AkEPRYNgwPifuENhnASxc1ePQN_",
+    externalUrl: "https://drive.google.com/file/d/1Wtk41AkEPRYNgwPifuENhnASxc1ePQN_/view?usp=drive_link"
+  },
+  {
+    id: "storaenzo",
+    title: "StoraEnzo",
+    category: "live-action",
+    categoryLabel: "Live Action Commercial",
+    client: "StoraEnzo",
+    format: "Live-Action Corporate Film",
+    thumb: "assets/thumbnails/storaenzo.jpg",
+    desc: "Live-action corporate film for StoraEnzo.",
+    sourceType: "drive",
+    driveId: "1HORpe8HzvaWqDYsIwMhGO2MWMrsSUqjc",
+    externalUrl: "https://drive.google.com/file/d/1HORpe8HzvaWqDYsIwMhGO2MWMrsSUqjc/view?usp=drive_link"
+  },
+  {
+    id: "finnair-holidays",
+    title: "FinnAir Holidays",
+    category: "live-action",
+    categoryLabel: "Live Action Commercial",
+    client: "FinnAir Holidays",
+    format: "Live-Action Corporate Film",
+    thumb: "assets/thumbnails/finnair-holidays.jpg",
+    desc: "Live-action commercial film for FinnAir Holidays.",
+    sourceType: "drive",
+    driveId: "1lQ5Uk6AWblVU7AUu8f6-f8fwL-0AOZmq",
+    externalUrl: "https://drive.google.com/file/d/1lQ5Uk6AWblVU7AUu8f6-f8fwL-0AOZmq/view?usp=drive_link"
+  },
+  {
+    id: "ezifish",
+    title: "Ezifish",
+    category: "live-action",
+    categoryLabel: "Live Action Commercial",
+    client: "Ezifish",
+    format: "Live-Action Corporate Film",
+    thumb: "assets/thumbnails/ezifish.jpg",
+    desc: "Live-action commercial work for Ezifish.",
+    sourceType: "drive",
+    driveId: "1ijyNRXQ6lngcuW6cg8f_WpfOLX9EUQ11",
+    externalUrl: "https://drive.google.com/file/d/1ijyNRXQ6lngcuW6cg8f_WpfOLX9EUQ11/view?usp=drive_link"
+  },
+  {
+    id: "mossybees",
+    title: "MossyBees",
+    category: "live-action",
+    categoryLabel: "Live Action Commercial",
+    client: "MossyBees",
+    format: "Live-Action Corporate Film",
+    thumb: "assets/thumbnails/mossybees.jpg",
+    desc: "Live-action brand film for MossyBees.",
+    sourceType: "drive",
+    driveId: "13N3dSX8ABrb8x9VDQ5J33rxBfmletTny",
+    externalUrl: "https://drive.google.com/file/d/13N3dSX8ABrb8x9VDQ5J33rxBfmletTny/view?usp=drive_link"
+  },
+  {
+    id: "toms-video-nz",
+    title: "Tom's Video New Zealand",
+    category: "live-action",
+    categoryLabel: "Live Action Commercial",
+    client: "New Zealand Motion Pictures",
+    format: "Live-Action Film",
+    thumb: "assets/thumbnails/toms-video-nz.jpg",
+    desc: "Live-action commercial production from New Zealand.",
+    sourceType: "drive",
+    driveId: "1r4G94UVTVsO6yKjSi3c-MpZDSDEC8WnO",
+    externalUrl: "https://drive.google.com/file/d/1r4G94UVTVsO6yKjSi3c-MpZDSDEC8WnO/view?usp=drive_link"
+  },
+  {
     id: "swastik-1",
     title: "Swastik Wellbeing Sanctuary — Film I",
     category: "live-action",
@@ -354,78 +432,6 @@ const PROJECTS = [
     sourceType: "youtube",
     videoId: "-__ZUbTJxqI",
     externalUrl: "https://youtu.be/-__ZUbTJxqI?si=b9ArvAOXVWuRCm6C"
-  },
-  {
-    id: "nokia-lumia",
-    title: "Nokia Lumia",
-    category: "live-action",
-    categoryLabel: "Live Action Commercial",
-    client: "Nokia",
-    format: "Live-Action Corporate Film (Drive)",
-    desc: "Live-action corporate commercial work for Nokia Lumia.",
-    sourceType: "drive",
-    driveId: "1Wtk41AkEPRYNgwPifuENhnASxc1ePQN_",
-    externalUrl: "https://drive.google.com/file/d/1Wtk41AkEPRYNgwPifuENhnASxc1ePQN_/view?usp=drive_link"
-  },
-  {
-    id: "storaenzo",
-    title: "StoraEnzo",
-    category: "live-action",
-    categoryLabel: "Live Action Commercial",
-    client: "StoraEnzo",
-    format: "Live-Action Corporate Film (Drive)",
-    desc: "Live-action corporate film for StoraEnzo.",
-    sourceType: "drive",
-    driveId: "1HORpe8HzvaWqDYsIwMhGO2MWMrsSUqjc",
-    externalUrl: "https://drive.google.com/file/d/1HORpe8HzvaWqDYsIwMhGO2MWMrsSUqjc/view?usp=drive_link"
-  },
-  {
-    id: "finnair-holidays",
-    title: "FinnAir Holidays",
-    category: "live-action",
-    categoryLabel: "Live Action Commercial",
-    client: "FinnAir Holidays",
-    format: "Live-Action Corporate Film (Drive)",
-    desc: "Live-action commercial film for FinnAir Holidays.",
-    sourceType: "drive",
-    driveId: "1lQ5Uk6AWblVU7AUu8f6-f8fwL-0AOZmq",
-    externalUrl: "https://drive.google.com/file/d/1lQ5Uk6AWblVU7AUu8f6-f8fwL-0AOZmq/view?usp=drive_link"
-  },
-  {
-    id: "ezifish",
-    title: "Ezifish",
-    category: "live-action",
-    categoryLabel: "Live Action Commercial",
-    client: "Ezifish",
-    format: "Live-Action Corporate Film (Drive)",
-    desc: "Live-action commercial work for Ezifish.",
-    sourceType: "drive",
-    driveId: "1ijyNRXQ6lngcuW6cg8f_WpfOLX9EUQ11",
-    externalUrl: "https://drive.google.com/file/d/1ijyNRXQ6lngcuW6cg8f_WpfOLX9EUQ11/view?usp=drive_link"
-  },
-  {
-    id: "mossybees",
-    title: "MossyBees",
-    category: "live-action",
-    categoryLabel: "Live Action Commercial",
-    client: "MossyBees",
-    format: "Live-Action Corporate Film (Drive)",
-    desc: "Live-action brand film for MossyBees.",
-    sourceType: "drive",
-    driveId: "13N3dSX8ABrb8x9VDQ5J33rxBfmletTny",
-    externalUrl: "https://drive.google.com/file/d/13N3dSX8ABrb8x9VDQ5J33rxBfmletTny/view?usp=drive_link"
-  },
-  {
-    id: "toms-video-nz",
-    title: "Tom's Video New Zealand",
-    category: "live-action",
-    categoryLabel: "Live Action Commercial",
-    client: "New Zealand Motion Pictures",
-    format: "Live-Action Film (Drive)",
-    desc: "Live-action commercial production from New Zealand.",
-    sourceType: "drive",
-    driveId: "1r4G94UVTVsO6yKjSi3c-MpZDSDEC8WnO",
-    externalUrl: "https://drive.google.com/file/d/1r4G94UVTVsO6yKjSi3c-MpZDSDEC8WnO/view?usp=drive_link"
   },
 
   // --- AI COMMERCIALS & BRAND FILMS (24) ---
@@ -481,15 +487,15 @@ const PROJECTS = [
   },
   {
     id: "bloomfield-pawna",
-    title: "Bloomfield Hills of Pawna",
+    title: "Bloomfield Hills of Pawna | Promotional Film",
     category: "ai-commercial",
     categoryLabel: "AI Promotional Film",
     client: "Bloomfield Hills of Pawna",
     format: "Promotional Film",
     desc: "A cinematic promotional film capturing the landscape, lifestyle and experience of Bloomfield Hills of Pawna.",
     sourceType: "youtube",
-    videoId: "8HuBWUCrP_s",
-    externalUrl: "https://youtu.be/8HuBWUCrP_s"
+    videoId: "yXhADfjh4mk",
+    externalUrl: "https://youtu.be/yXhADfjh4mk"
   },
   {
     id: "rbi-bank",
@@ -974,17 +980,22 @@ function initPortfolio() {
 
     grid.innerHTML = visible
       .map((p) => {
-        const mediaHtml =
-          p.sourceType === "youtube"
-            ? `<img src="https://i.ytimg.com/vi/${p.videoId}/hqdefault.jpg" alt="${p.title}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-               <div class="portfolio-slate" style="display:none;">
-                 <div class="portfolio-slate-kicker">${p.categoryLabel}</div>
-                 <div class="portfolio-slate-name">${p.title}</div>
-               </div>`
-            : `<div class="portfolio-slate">
-                 <div class="portfolio-slate-kicker">${p.categoryLabel} · ${p.client}</div>
-                 <div class="portfolio-slate-name">${p.title}</div>
-               </div>`;
+        const thumbSrc = p.thumb
+          ? p.thumb
+          : p.sourceType === "youtube"
+            ? `https://i.ytimg.com/vi/${p.videoId}/hqdefault.jpg`
+            : null;
+
+        const mediaHtml = thumbSrc
+          ? `<img src="${thumbSrc}" alt="${p.title}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+             <div class="portfolio-slate" style="display:none;">
+               <div class="portfolio-slate-kicker">${p.categoryLabel}</div>
+               <div class="portfolio-slate-name">${p.title}</div>
+             </div>`
+          : `<div class="portfolio-slate">
+               <div class="portfolio-slate-kicker">${p.categoryLabel} · ${p.client}</div>
+               <div class="portfolio-slate-name">${p.title}</div>
+             </div>`;
 
         return `
           <article class="portfolio-item" role="button" tabindex="0" data-case-id="${p.id}">
