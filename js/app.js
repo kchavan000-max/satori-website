@@ -1,6 +1,6 @@
 /**
- * SATORI ADVERTISING & ENTERTAINMENT — STUDIO APPLICATION
- * Source of Truth: Website Data (1).docx
+ * TRIVA PRODUCTIONS PVT. LTD. — STUDIO APPLICATION
+ * Domain: https://trivaproduction.com/
  */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -16,12 +16,12 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* ==========================================================================
-   1. PROJECTS CATALOGUE (WEBSITE DATA (1).DOCX)
+   1. PROJECTS CATALOGUE
    Categories:
    - feature       (Feature Films)
    - ai            (AI Cinema)
    - live-action   (Live Action Commercials & Brand Films)
-   - ai-commercial (AI Commercials & Brand Films)
+   - ai-commercial (AI Corporate Works — exact curated sequence of 24 items)
    - hybrid        (Hybrid Productions)
    ========================================================================== */
 const PROJECTS = [
@@ -31,11 +31,12 @@ const PROJECTS = [
     title: "Imago (2018)",
     category: "feature",
     categoryLabel: "Feature Film",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     director: "Karan S. Chavan",
     format: "Marathi Feature Film",
+    thumb: "assets/thumbnails/imago-netflix.jpg",
     distribution: "Netflix (126 Countries, 2019–2022) · Waves OTT",
-    recognition: "Jio MAMI (Official Selection & Oxfam Nominee), NFDC Film Bazaar Goa, KIFF (Best Director & Public Choice), Dadasaheb Phalke Jury Mention, Jagran Film Festival, 10th Chicago South Asian Film Festival",
+    recognition: "Jio MAMI (Official Selection & Oxfam Nominee), NFDC Film Bazaar Goa, KIFF (Best Director, Audience Choice & Best Actress), Dadasaheb Phalke Jury Mention, Jagran Film Festival, Chicago International Film Festival",
     desc: "Karan S. Chavan's debut Marathi feature film premiered at the Jio MAMI Mumbai Film Festival (2018) before its worldwide release on Netflix across 126 countries and current streaming on Waves OTT.",
     sourceType: "youtube",
     videoId: "nqsoq0Vhs2A",
@@ -46,7 +47,7 @@ const PROJECTS = [
     title: "Bardovi (2024)",
     category: "feature",
     categoryLabel: "Feature Film",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     director: "Karan S. Chavan",
     format: "Hindi Supernatural Thriller",
     distribution: "Theatrical (India & Selected UK Cinemas) · Waves OTT",
@@ -76,15 +77,15 @@ const PROJECTS = [
     title: "Chikeezing",
     category: "feature",
     categoryLabel: "Feature Film",
-    client: "Co-Producer: Satori Entertainment",
+    client: "Co-Producer: Triva Productions",
     director: "Rajendra Bagate",
     format: "Marathi Feature Film",
     distribution: "Theatrical Release in India",
-    recognition: "Co-Produced by Satori Entertainment & Sid Vinchurkar",
-    desc: "A Marathi feature film directed by Rajendra Bagate and co-produced by Satori Entertainment. A tender coming-of-age story told through the curious eyes of a young boy and his dreams of a world beyond his own.",
+    recognition: "Co-Produced by Triva Productions & Sid Vinchurkar",
+    desc: "A Marathi feature film directed by Rajendra Bagate and co-produced by Triva Productions. A tender coming-of-age story told through the curious eyes of a young boy and his dreams of a world beyond his own.",
     sourceType: "youtube",
-    videoId: "z-lSYpghmAg",
-    externalUrl: "https://youtu.be/z-lSYpghmAg"
+    videoId: "1x1MXE2awhw",
+    externalUrl: "https://youtu.be/1x1MXE2awhw?si=vf75KUhlcz_3Y4oR"
   },
 
   // --- HYBRID PRODUCTIONS (1) ---
@@ -93,8 +94,8 @@ const PROJECTS = [
     title: "AI + Live-Action Hybrid Test",
     category: "hybrid",
     categoryLabel: "Hybrid Production",
-    client: "Satori Hybrid Lab",
-    director: "Satori Advertising & Entertainment",
+    client: "Triva Hybrid Lab",
+    director: "Triva Productions Pvt. Ltd.",
     format: "AI + Live-Action Hybrid Production",
     distribution: "Studio Production Pipeline Showcase",
     recognition: "AI-generated environments & characters integrated with real-world cinematography",
@@ -110,11 +111,11 @@ const PROJECTS = [
     title: "The Last Wanderer",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     director: "Karan S. Chavan",
     format: "AI Short Film",
     recognition: "Best AI Film Award — Nagpur IFF (2026) · AI Summit, New Delhi",
-    desc: "Showcased at the AI Summit in New Delhi and awarded Best AI Film at the Nagpur International Film Festival in 2026, highlighting Satori's integration of artificial intelligence with cinematic craft.",
+    desc: "Showcased at the AI Summit in New Delhi and awarded Best AI Film at the Nagpur International Film Festival in 2026, highlighting Triva Productions' integration of artificial intelligence with cinematic craft.",
     sourceType: "youtube",
     videoId: "rz29KnNttIU",
     externalUrl: "https://youtu.be/rz29KnNttIU"
@@ -124,7 +125,7 @@ const PROJECTS = [
     title: "Maun",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     director: "Karan S. Chavan",
     format: "AI Short Film",
     recognition: "Official Showcase — AI Summit, New Delhi",
@@ -138,7 +139,7 @@ const PROJECTS = [
     title: "Meenakshi",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     campaignGroup: "Meenakshi",
     desc: "AI-powered short film exploring atmospheric storytelling and generative cinema craft.",
@@ -151,7 +152,7 @@ const PROJECTS = [
     title: "Meenakshi — Cut II",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     campaignGroup: "Meenakshi",
     desc: "Alternate edition of the AI-powered short film Meenakshi.",
@@ -164,7 +165,7 @@ const PROJECTS = [
     title: "Between",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "AI-powered short narrative exploring psychological space and visual rhythm.",
     sourceType: "youtube",
@@ -176,9 +177,9 @@ const PROJECTS = [
     title: "Sara",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
-    desc: "AI-powered character short film from Satori Entertainment.",
+    desc: "AI-powered character short film from Triva Productions.",
     sourceType: "youtube",
     videoId: "qOpPHM4Ii7s",
     externalUrl: "https://youtu.be/qOpPHM4Ii7s?si=q4wSdOXUGRTKcPhk"
@@ -188,7 +189,7 @@ const PROJECTS = [
     title: "Bunny",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "AI-powered short film exploring stylized visual storytelling.",
     sourceType: "youtube",
@@ -200,19 +201,19 @@ const PROJECTS = [
     title: "Fly",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film (Drive Screening)",
-    desc: "AI-powered short film hosted on Google Drive.",
+    desc: "AI-powered short film from Triva Productions, available for direct screening.",
     sourceType: "drive",
-    driveId: "1CZ42T5XP1Dvtem7cPJ8AuTUiTJhp3d_r",
-    externalUrl: "https://drive.google.com/file/d/1CZ42T5XP1Dvtem7cPJ8AuTUiTJhp3d_r/view?usp=drive_link"
+    driveId: "1ZovvVHNrf2gw2VvPmzLy0bsN5we8hw_b",
+    externalUrl: "https://drive.google.com/file/d/1ZovvVHNrf2gw2VvPmzLy0bsN5we8hw_b/view?usp=sharing"
   },
   {
     id: "radheya",
     title: "Radheya",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "Mythological AI visual short film.",
     sourceType: "youtube",
@@ -224,7 +225,7 @@ const PROJECTS = [
     title: "Vasudev",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "Cultural folklore visualized through AI-assisted filmmaking.",
     sourceType: "youtube",
@@ -236,7 +237,7 @@ const PROJECTS = [
     title: "Void",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "Experimental AI-generated visual narrative.",
     sourceType: "youtube",
@@ -248,7 +249,7 @@ const PROJECTS = [
     title: "Her",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "AI-powered short film.",
     sourceType: "youtube",
@@ -260,7 +261,7 @@ const PROJECTS = [
     title: "Home",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "AI-powered short film.",
     sourceType: "youtube",
@@ -272,7 +273,7 @@ const PROJECTS = [
     title: "Realm of the Serpents",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "Mythological world-building AI short film.",
     sourceType: "youtube",
@@ -284,7 +285,7 @@ const PROJECTS = [
     title: "Mukti",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "AI-powered short film.",
     sourceType: "youtube",
@@ -296,7 +297,7 @@ const PROJECTS = [
     title: "Yatra",
     category: "ai",
     categoryLabel: "AI Cinema",
-    client: "Satori Entertainment",
+    client: "Triva Productions",
     format: "AI Short Film",
     desc: "AI-powered short film.",
     sourceType: "youtube",
@@ -434,12 +435,13 @@ const PROJECTS = [
     externalUrl: "https://youtu.be/-__ZUbTJxqI?si=b9ArvAOXVWuRCm6C"
   },
 
-  // --- AI COMMERCIALS & BRAND FILMS (24) ---
+  // --- AI CORPORATE WORKS (24 — EXACT REQUESTED SEQUENCE) ---
+  // 1. EVERIQ
   {
     id: "everiq-pour",
-    title: "EVERIQ | Make Every Pour A Moment",
+    title: "EVERIQ | Make Every Pour A Moment | Lifestyle AI Brand Film",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Film",
+    categoryLabel: "AI Corporate Work",
     client: "EVERIQ",
     format: "Lifestyle AI Brand Film",
     desc: "A lifestyle film created for EVERIQ, capturing the spirit of modern living, spontaneous moments and everyday celebrations. From everyday escapes to unforgettable experiences, this film brings EVERIQ's brand philosophy to life.",
@@ -447,131 +449,48 @@ const PROJECTS = [
     videoId: "ji7AiBec8Q4",
     externalUrl: "https://youtu.be/ji7AiBec8Q4"
   },
-  {
-    id: "davakhar-bio",
-    title: "Santosh Davakhar | AI Bio Docu-Fiction",
-    category: "ai-commercial",
-    categoryLabel: "AI Corporate Work",
-    client: "Davakhar Infrastructure Pvt. Ltd.",
-    format: "AI-Generated Docu-Fiction",
-    campaignGroup: "Davakhar",
-    desc: "An AI-created bio docu-fiction exploring the life and journey of Santosh Davakhar, director of the film Gondhal (India's Official Entry for the Oscars), through the visual language of cinematic storytelling.",
-    sourceType: "youtube",
-    videoId: "GHKThRNOjRs",
-    externalUrl: "https://youtu.be/GHKThRNOjRs"
-  },
-  {
-    id: "medtransgo-access",
-    title: "ACCESS | Independence, with Care",
-    category: "ai-commercial",
-    categoryLabel: "AI Brand Film",
-    client: "MedTransGo",
-    format: "Christmas Brand Film",
-    campaignGroup: "MedTransGo",
-    desc: "Some journeys bring us closer to what matters most. This Christmas, celebrate care, dignity, and the freedom to stay connected. ACCESS. Independence, with care.",
-    sourceType: "youtube",
-    videoId: "2YVHdmSl4k0",
-    externalUrl: "https://youtu.be/2YVHdmSl4k0"
-  },
-  {
-    id: "ceasefire-brand",
-    title: "CeaseFire | Brand Film",
-    category: "ai-commercial",
-    categoryLabel: "AI Brand Film",
-    client: "CeaseFire",
-    format: "Brand Film",
-    desc: "A brand film showcasing CeaseFire's fire safety solutions, bringing the importance of safety and protection into everyday spaces.",
-    sourceType: "youtube",
-    videoId: "yHOhlKpfbXc",
-    externalUrl: "https://youtu.be/yHOhlKpfbXc"
-  },
-  {
-    id: "bloomfield-pawna",
-    title: "Bloomfield Hills of Pawna | Promotional Film",
-    category: "ai-commercial",
-    categoryLabel: "AI Promotional Film",
-    client: "Bloomfield Hills of Pawna",
-    format: "Promotional Film",
-    desc: "A cinematic promotional film capturing the landscape, lifestyle and experience of Bloomfield Hills of Pawna.",
-    sourceType: "youtube",
-    videoId: "yXhADfjh4mk",
-    externalUrl: "https://youtu.be/yXhADfjh4mk"
-  },
-  {
-    id: "rbi-bank",
-    title: "RBI Bank Campaign",
-    category: "ai-commercial",
-    categoryLabel: "AI Corporate Work",
-    client: "RBI Bank",
-    format: "AI Corporate Campaign",
-    desc: "Corporate campaign film created for RBI Bank.",
-    sourceType: "youtube",
-    videoId: "gJPHlJQCdLk",
-    externalUrl: "https://youtu.be/gJPHlJQCdLk"
-  },
-  {
-    id: "idfc-bank",
-    title: "IDFC Bank Digital Campaign",
-    category: "ai-commercial",
-    categoryLabel: "AI Corporate Work",
-    client: "IDFC Bank",
-    format: "Digital Short",
-    desc: "Digital campaign film for IDFC Bank.",
-    sourceType: "youtube",
-    videoId: "gS-pwfA13dg",
-    externalUrl: "https://youtube.com/shorts/gS-pwfA13dg"
-  },
+  // 2. RISING SPACES
   {
     id: "rising-spaces",
-    title: "Rising Spaces",
+    title: "Rising Spaces | Corporate Brand Film",
     category: "ai-commercial",
     categoryLabel: "AI Corporate Work",
     client: "Rising Spaces",
-    format: "Corporate Brand Film",
-    desc: "Corporate brand film for Rising Spaces.",
+    format: "AI Corporate Brand Film",
+    desc: "A cinematic corporate film created for Rising Spaces, presenting modern architecture, thoughtful design, and contemporary living through elevated visual storytelling.",
     sourceType: "youtube",
     videoId: "v9WOW4nyfDo",
     externalUrl: "https://youtu.be/v9WOW4nyfDo"
   },
+  // 3. Revive (1)
   {
-    id: "gokul-1",
-    title: "Gokul Ads — Campaign I",
+    id: "revive-ai-intro",
+    title: "Revive Wellness & Gym | AI Intro Promo",
     category: "ai-commercial",
     categoryLabel: "AI Corporate Work",
-    client: "Gokul",
-    format: "Brand Advertisement",
-    campaignGroup: "Gokul",
-    desc: "Brand advertisement for Gokul.",
+    client: "Revive Wellness & Gym",
+    format: "AI-Generated Promotional Film",
+    campaignGroup: "Revive",
+    desc: "An AI-generated promotional film introducing Revive Wellness & Gym, bringing the brand's identity and fitness experience to life through AI-powered visual storytelling.",
     sourceType: "youtube",
-    videoId: "2WK3taobHg4",
-    externalUrl: "https://youtu.be/2WK3taobHg4"
+    videoId: "9Up9YRW0BjU",
+    externalUrl: "https://youtu.be/9Up9YRW0BjU"
   },
+  // 4. Revive (2)
   {
-    id: "gokul-2",
-    title: "Gokul Ads — Campaign II",
+    id: "revive-brand-film",
+    title: "Revive Wellness & Gym | Brand Film",
     category: "ai-commercial",
     categoryLabel: "AI Corporate Work",
-    client: "Gokul",
-    format: "Brand Advertisement",
-    campaignGroup: "Gokul",
-    desc: "Brand advertisement for Gokul.",
-    sourceType: "youtube",
-    videoId: "9ICf4lOubfo",
-    externalUrl: "https://youtu.be/9ICf4lOubfo"
-  },
-  {
-    id: "medtransgo-sample",
-    title: "MedTransGo Brand Story",
-    category: "ai-commercial",
-    categoryLabel: "AI Brand Film",
-    client: "MedTransGo",
+    client: "Revive Wellness & Gym",
     format: "Brand Film",
-    campaignGroup: "MedTransGo",
-    desc: "A quick sample video created for MedTransGo, exploring the brand's communication and visual storytelling approach.",
+    campaignGroup: "Revive",
+    desc: "A brand film capturing Revive's identity, wellness philosophy and approach to fitness, movement and lifestyle.",
     sourceType: "youtube",
-    videoId: "3ilkX766-wg",
-    externalUrl: "https://youtu.be/3ilkX766-wg"
+    videoId: "moIM3p2CQlY",
+    externalUrl: "https://youtu.be/moIM3p2CQlY"
   },
+  // 5. Davakhar Infrastructure (1)
   {
     id: "davakhar-1",
     title: "Davakhar Infrastructure | Brand Film 01",
@@ -585,6 +504,7 @@ const PROJECTS = [
     videoId: "76a_8SdE3XU",
     externalUrl: "https://youtu.be/76a_8SdE3XU"
   },
+  // 6. Davakhar Infrastructure (2)
   {
     id: "davakhar-2",
     title: "Davakhar Infrastructure | Brand Film 02",
@@ -598,6 +518,7 @@ const PROJECTS = [
     videoId: "gQMIiqcMGEQ",
     externalUrl: "https://youtu.be/gQMIiqcMGEQ"
   },
+  // 7. Davakhar Infrastructure (3)
   {
     id: "davakhar-3",
     title: "Davakhar Infrastructure | Brand Film 03",
@@ -611,37 +532,134 @@ const PROJECTS = [
     videoId: "_FgJL4w2Vmk",
     externalUrl: "https://youtu.be/_FgJL4w2Vmk"
   },
+  // 8. Davakhar Infrastructure (4)
   {
-    id: "revive-ai-intro",
-    title: "Revive Wellness & Gym | AI Intro Promo",
+    id: "davakhar-bio",
+    title: "Santosh Davakhar | AI Bio Docu-Fiction",
     category: "ai-commercial",
-    categoryLabel: "AI Promotional Film",
-    client: "Revive Wellness & Gym",
-    format: "AI-Generated Promotional Film",
-    campaignGroup: "Revive",
-    desc: "An AI-generated promotional film introducing Revive Wellness & Gym, bringing the brand's identity and fitness experience to life through AI-powered visual storytelling.",
+    categoryLabel: "AI Corporate Work",
+    client: "Davakhar Infrastructure Pvt. Ltd.",
+    format: "AI-Generated Docu-Fiction",
+    campaignGroup: "Davakhar",
+    desc: "An AI-created bio docu-fiction exploring the life and journey of Santosh Davakhar, director of the film Gondhal (India's Official Entry for the Oscars), through the visual language of cinematic storytelling.",
     sourceType: "youtube",
-    videoId: "9Up9YRW0BjU",
-    externalUrl: "https://youtu.be/9Up9YRW0BjU"
+    videoId: "GHKThRNOjRs",
+    externalUrl: "https://youtu.be/GHKThRNOjRs"
   },
+  // 9. CeaseFire
   {
-    id: "revive-brand-film",
-    title: "Revive Wellness & Gym | Brand Film",
+    id: "ceasefire-brand",
+    title: "CeaseFire | Brand Film",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Film",
-    client: "Revive Wellness & Gym",
+    categoryLabel: "AI Corporate Work",
+    client: "CeaseFire",
     format: "Brand Film",
-    campaignGroup: "Revive",
-    desc: "A brand film capturing Revive's identity, wellness philosophy and approach to fitness, movement and lifestyle.",
+    desc: "A brand film showcasing CeaseFire's fire safety solutions, bringing the importance of safety and protection into everyday spaces.",
     sourceType: "youtube",
-    videoId: "moIM3p2CQlY",
-    externalUrl: "https://youtu.be/moIM3p2CQlY"
+    videoId: "yHOhlKpfbXc",
+    externalUrl: "https://youtu.be/yHOhlKpfbXc"
   },
+  // 10. Bloomfield
+  {
+    id: "bloomfield-pawna",
+    title: "Bloomfield Hills of Pawna | Promotional Film",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "Bloomfield Hills of Pawna",
+    format: "Promotional Film",
+    desc: "A cinematic promotional film capturing the landscape, lifestyle and experience of Bloomfield Hills of Pawna.",
+    sourceType: "youtube",
+    videoId: "yXhADfjh4mk",
+    externalUrl: "https://youtu.be/yXhADfjh4mk"
+  },
+  // 11. MedTransGo (1)
+  {
+    id: "medtransgo-sample",
+    title: "MedTransGo",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "MedTransGo",
+    format: "Brand Film",
+    campaignGroup: "MedTransGo",
+    desc: "A quick sample video created for MedTransGo, exploring the brand's communication and visual storytelling approach.",
+    sourceType: "youtube",
+    videoId: "3ilkX766-wg",
+    externalUrl: "https://youtu.be/3ilkX766-wg"
+  },
+  // 12. MedTransGo (2)
+  {
+    id: "medtransgo-access",
+    title: "ACCESS | Independence, with Care | Christmas Brand Film",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "MedTransGo",
+    format: "Christmas Brand Film",
+    campaignGroup: "MedTransGo",
+    desc: "Some journeys bring us closer to what matters most. This Christmas, celebrate care, dignity, and the freedom to stay connected. ACCESS. Independence, with care.",
+    sourceType: "youtube",
+    videoId: "2YVHdmSl4k0",
+    externalUrl: "https://youtu.be/2YVHdmSl4k0"
+  },
+  // 13. RBI BANK
+  {
+    id: "rbi-bank",
+    title: "RBI Bank | Corporate Campaign Film",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "RBI Bank",
+    format: "AI Corporate Campaign",
+    desc: "An AI-crafted corporate campaign film developed for RBI Bank, translating institutional trust and banking communication into crisp, accessible visual storytelling.",
+    sourceType: "youtube",
+    videoId: "gJPHlJQCdLk",
+    externalUrl: "https://youtu.be/gJPHlJQCdLk"
+  },
+  // 14. IDFC BANK
+  {
+    id: "idfc-bank",
+    title: "IDFC Bank | Digital Campaign Short",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "IDFC Bank",
+    format: "Digital Short",
+    desc: "A concise digital-first campaign short created for IDFC Bank, designed to capture attention across mobile and social platforms.",
+    sourceType: "youtube",
+    videoId: "gS-pwfA13dg",
+    externalUrl: "https://youtube.com/shorts/gS-pwfA13dg"
+  },
+  // 15. GOKUL ADS (1)
+  {
+    id: "gokul-1",
+    title: "Gokul Ads | Brand Film 01",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "Gokul",
+    format: "Brand Advertisement",
+    campaignGroup: "Gokul",
+    desc: "An AI-powered brand advertisement crafted for Gokul, spotlighting everyday freshness, family warmth, and trusted dairy heritage.",
+    sourceType: "youtube",
+    videoId: "2WK3taobHg4",
+    externalUrl: "https://youtu.be/2WK3taobHg4"
+  },
+  // 16. GOKUL ADS (2)
+  {
+    id: "gokul-2",
+    title: "Gokul Ads | Brand Film 02",
+    category: "ai-commercial",
+    categoryLabel: "AI Corporate Work",
+    client: "Gokul",
+    format: "Brand Advertisement",
+    campaignGroup: "Gokul",
+    desc: "A companion brand advertisement produced for Gokul, pairing vibrant visual storytelling with crisp product-led messaging.",
+    sourceType: "youtube",
+    videoId: "9ICf4lOubfo",
+    externalUrl: "https://youtu.be/9ICf4lOubfo"
+  },
+  // 17. REVIVE | HYROX Feature 01
   {
     id: "revive-hyrox-1",
-    title: "Revive | HYROX Feature I",
+    title: "Revive | HYROX Feature 01",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Feature Reel",
     campaignGroup: "Revive",
@@ -650,11 +668,12 @@ const PROJECTS = [
     videoId: "n_ZlOSjFOoI",
     externalUrl: "https://youtube.com/shorts/n_ZlOSjFOoI"
   },
+  // 18. Revive | Promotional Reel
   {
     id: "revive-promo-reel",
     title: "Revive | Promotional Reel",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Promotional Reel",
     campaignGroup: "Revive",
@@ -663,11 +682,12 @@ const PROJECTS = [
     videoId: "aM95MS3eDUk",
     externalUrl: "https://youtube.com/shorts/aM95MS3eDUk"
   },
+  // 19. Revive | Ice Bath Experience
   {
     id: "revive-ice-bath",
     title: "Revive | Ice Bath Experience",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Feature Reel",
     campaignGroup: "Revive",
@@ -676,11 +696,12 @@ const PROJECTS = [
     videoId: "iB2HrITBIbg",
     externalUrl: "https://youtube.com/shorts/iB2HrITBIbg?feature=share"
   },
+  // 20. Revive | Spa & Steam Bath
   {
     id: "revive-spa",
     title: "Revive | Spa & Steam Bath",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Visual Feature",
     campaignGroup: "Revive",
@@ -689,11 +710,12 @@ const PROJECTS = [
     videoId: "lL7zhWcE5Fc",
     externalUrl: "https://youtube.com/shorts/lL7zhWcE5Fc"
   },
+  // 21. Revive | Pilates
   {
     id: "revive-pilates",
     title: "Revive | Pilates",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Feature Reel",
     campaignGroup: "Revive",
@@ -702,11 +724,12 @@ const PROJECTS = [
     videoId: "Cqofs-Tcx3A",
     externalUrl: "https://youtube.com/shorts/Cqofs-Tcx3A"
   },
+  // 22. Revive | Gym Equipment Showcase 01
   {
     id: "revive-equipment-1",
     title: "Revive | Gym Equipment Showcase 01",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Visual Showcase",
     campaignGroup: "Revive",
@@ -715,11 +738,12 @@ const PROJECTS = [
     videoId: "HKE08PQPf1w",
     externalUrl: "https://youtube.com/shorts/HKE08PQPf1w"
   },
+  // 23. Revive | Gym Equipment Showcase 02
   {
     id: "revive-equipment-2",
     title: "Revive | Gym Equipment Showcase 02",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Dynamic Showcase",
     campaignGroup: "Revive",
@@ -728,11 +752,12 @@ const PROJECTS = [
     videoId: "0x6QBcV9CJQ",
     externalUrl: "https://youtube.com/shorts/0x6QBcV9CJQ"
   },
+  // 24. Revive | HYROX Feature 02
   {
     id: "revive-hyrox-2",
-    title: "Revive | HYROX Feature II",
+    title: "Revive | HYROX Feature 02",
     category: "ai-commercial",
-    categoryLabel: "AI Brand Reel",
+    categoryLabel: "AI Corporate Work",
     client: "Revive Wellness & Gym",
     format: "Feature Reel",
     campaignGroup: "Revive",
@@ -744,7 +769,7 @@ const PROJECTS = [
 ];
 
 /* ==========================================================================
-   2. TEAM DATA (UPDATED BIOS & PORTRAITS FROM WEBSITE DATA (1).DOCX)
+   2. TEAM DATA
    ========================================================================== */
 const TEAM_DATA = [
   {
@@ -766,9 +791,10 @@ const TEAM_DATA = [
     photo: "assets/team/sid-vinchurkar.jpg",
     summary: "Creative entrepreneur and filmmaker with over two decades across gaming, digital media, advertising, and cinema—former MD & Partner at Wunderman Thompson India.",
     paragraphs: [
-      "Sid Vinchurkar is a creative entrepreneur and filmmaker with over two decades of experience across digital media, technology, gaming, advertising and cinema. His career brings together creative vision, business leadership and a passion for storytelling.",
-      "He began his journey in the gaming industry with Gameloft, Mobile2win, Hungama and Digital Chocolate, building creative teams and production studios. In 2010, he joined Wunderman Thompson as Managing Director and Partner, leading its India operations for over eight years.",
-      "He currently leads UMAIN and New Zealand Motion Pictures, while pursuing filmmaking with credits including directing the Marathi feature Bol Bol Rani and co-producing Chikeezing."
+      "Sid Vinchurkar is a creative entrepreneur and filmmaker with over two decades of experience spanning digital media, technology, gaming, advertising, and cinema. His career sits at the intersection of creative vision, strategic leadership, and storytelling.",
+      "He began his journey in the gaming industry with Gameloft, Mobile2win, Hungama, and Digital Chocolate, where he built creative teams, established production studios, and drove international collaborations. In 2010, he joined Wunderman Thompson as Managing Director and Partner, leading its India operations for more than eight years across business strategy, digital production, technology consulting, and organisational growth.",
+      "Currently, Sid leads UMAIN and New Zealand Motion Pictures while actively pursuing filmmaking. His credits include directing the Marathi feature Bol Bol Rani and co-producing Chikeezing, alongside other independent projects. His agency-produced ad films have won at Cannes, and his produced films have earned awards and official selections at over 16 national and international festivals—including a spot as one of only two Marathi films selected at IFFI Goa 2026.",
+      "At Triva Productions, Sid unites his entrepreneurial background with creative leadership to develop compelling stories, nurture talent, and produce meaningful cinema that resonates across cultures and generations."
     ]
   },
   {
@@ -778,9 +804,15 @@ const TEAM_DATA = [
     photo: "assets/team/harish-kulkarni.jpg",
     summary: "Creative Strategist with a cinematographer's eye, 15+ years across wildlife, brand films, and documentaries, uniting science, human psychology, and storytelling.",
     paragraphs: [
-      "Harish Kulkarni is a Creative Strategist with a cinematographer's eye and a storyteller's mind. With a foundation in science, he was drawn to the science behind commercial art, which led him to pursue his career as a creative professional.",
-      "With over 15 years of experience, he has worked on wildlife films, brand films, and documentaries on various subjects. His work has been screened at renowned festivals and won awards for cinematography.",
-      "After a decade of leading end-to-end production, he transitioned into the role of Creative Strategist. His edge lies in bringing science and creativity together—using deep grounded understanding and a keen interest in human psychology to shape concepts into impactful stories."
+      "Harish Kulkarni is a Creative Strategist with a cinematographer’s eye and a storyteller’s mind. Built on a foundation in science, his fascination with the mechanics behind commercial art led him to build a career as a creative professional.",
+      "With over 15 years of experience spanning wildlife films, brand films, and documentaries, Harish spent his first decade leading end-to-end productions. His visual storytelling has earned awards for cinematography and screenings at renowned platforms. Today, he channels a grounded analytical perspective and a keen interest in human psychology into his role as a Creative Strategist—bridging science and creativity to shape raw concepts into impactful stories."
+    ],
+    highlightsTitle: "Selected Screenings & Awards",
+    highlights: [
+      "Screened: Radhanagari – Land of the Gaur at the Pune International Film Festival",
+      "Featured: Migration Magic on Nat Geo Traveller India (web)",
+      "Best Cinematographer: Past Present Nature (Short Film) at the My Mumbai Short Film Festival",
+      "Best Cinematographer: Mendhpal Ani Mi (Documentary) at the National Short Film Festival 2016, organised by Pune University"
     ]
   },
   {
@@ -792,7 +824,7 @@ const TEAM_DATA = [
     paragraphs: [
       "Digambar Patil is a filmmaker and creative professional with over 10 years of experience in film and theatre and 6 years in advertising. His work spans feature films, short films, theatre productions, television commercials and branded content.",
       "With a background in English Literature, he brings together narrative development, creative direction and cinematic storytelling. His film credits include Bardovi, Bol Bol Rani, Chikeezing, and short films Foolmate and Pages of Deceptions, alongside 15+ theatre productions and 10+ television commercials.",
-      "At Satori Advertising & Entertainment, he leads creative development across film, advertising and AI-driven productions, overseeing concepts, scripts, visual direction and execution."
+      "At Triva Productions, he leads creative development across film, advertising and AI-driven productions, overseeing concepts, scripts, visual direction and execution."
     ]
   },
   {
@@ -846,16 +878,41 @@ const CLIENTS_LIST = [
 ];
 
 /* ==========================================================================
-   4. PRELOADER
+   4. INTRODUCTORY LOGO ANIMATION -> HERO REVEAL
    ========================================================================== */
 function initPreloader() {
   const preloader = document.getElementById("preloader");
-  if (!preloader) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    preloader.classList.add("hidden");
+  const skipBtn = document.getElementById("preloader-skip");
+
+  const revealHero = () => {
+    if (preloader) preloader.classList.add("hidden");
+    document.body.classList.remove("intro-active");
+    document.body.classList.add("hero-ready");
+  };
+
+  if (!preloader || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    revealHero();
     return;
   }
-  setTimeout(() => preloader.classList.add("hidden"), 900);
+
+  let finished = false;
+  const finishIntro = () => {
+    if (finished) return;
+    finished = true;
+    clearTimeout(timer);
+    revealHero();
+  };
+
+  const timer = setTimeout(finishIntro, 2450);
+
+  if (skipBtn) {
+    skipBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      finishIntro();
+    });
+  }
+
+  preloader.addEventListener("click", finishIntro);
 }
 
 /* ==========================================================================
@@ -1197,7 +1254,18 @@ function initBioModal() {
     avatarEl.alt = m.name;
     roleEl.textContent = m.role;
     nameEl.textContent = m.name;
-    bodyEl.innerHTML = m.paragraphs.map((p) => `<p>${p}</p>`).join("");
+
+    let html = m.paragraphs.map((p) => `<p>${p}</p>`).join("");
+    if (m.highlights && m.highlights.length) {
+      html += `
+        <div class="bio-highlights">
+          <div class="bio-highlights-title">${m.highlightsTitle || "Highlights"}</div>
+          <ul>${m.highlights.map((item) => `<li>${item}</li>`).join("")}</ul>
+        </div>
+      `;
+    }
+    bodyEl.innerHTML = html;
+
     modal.classList.add("active");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
@@ -1222,7 +1290,7 @@ function initBioModal() {
    11. CONTACT FORM & WHATSAPP LAUNCHER
    ========================================================================== */
 function initContactForm() {
-  const form = document.getElementById("satori-contact-form");
+  const form = document.getElementById("triva-contact-form");
   const statusBox = document.getElementById("form-status");
   const whatsappBtn = document.getElementById("whatsapp-direct-btn");
 
@@ -1249,7 +1317,7 @@ function initContactForm() {
         btn.disabled = false;
         if (labelSpan) labelSpan.textContent = "Send Message →";
         form.reset();
-        statusBox.innerHTML = `Thank you, <strong>${name}</strong>. Your inquiry for <strong>${type}</strong> is ready. We will follow up via <strong>${email}</strong> or you can reach us directly at <a href="mailto:satoriientertainment@gmail.com" style="text-decoration:underline;">satoriientertainment@gmail.com</a>.`;
+        statusBox.innerHTML = `Thank you, <strong>${name}</strong>. Your inquiry for <strong>${type}</strong> is ready. We will follow up via <strong>${email}</strong> or you can reach us directly at <a href="mailto:trivaaproductions@gmail.com" style="text-decoration:underline;">trivaaproductions@gmail.com</a>.`;
         statusBox.classList.add("visible");
       }, 500);
     });
@@ -1259,7 +1327,7 @@ function initContactForm() {
     whatsappBtn.addEventListener("click", (e) => {
       e.preventDefault();
       const msg = encodeURIComponent(
-        "Hello Karan, I would like to discuss a project with Satori Advertising & Entertainment."
+        "Hello Karan, I would like to discuss a project with Triva Productions Pvt. Ltd."
       );
       window.open(`https://wa.me/918408800532?text=${msg}`, "_blank", "noopener,noreferrer");
     });
